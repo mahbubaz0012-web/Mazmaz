@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAZ SAT SET | Global Capital Management</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0a0f1c;color:#e6e6e6;overflow-x:hidden;}
+html{scroll-behavior:smooth;}
+
+/* LOADER */
+#loader{
+position:fixed;width:100%;height:100vh;
+background:#000;
+display:flex;justify-content:center;align-items:center;
+flex-direction:column;z-index:9999;
+}
+#loader h1{
+color:#D4AF37;
+letter-spacing:5px;
+animation:glow 1.5s infinite alternate;
+}
+@keyframes glow{
+from{text-shadow:0 0 10px #D4AF37;}
+to{text-shadow:0 0 40px #D4AF37;}
+}
+
+/* NAVBAR */
+nav{
+position:fixed;width:100%;
+padding:20px 80px;
+display:flex;justify-content:space-between;
+background:rgba(10,15,28,0.8);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+nav h2{color:#D4AF37;font-weight:700;}
+nav a{
+color:#bbb;text-decoration:none;
+margin-left:30px;transition:0.3s;
+}
+nav a:hover{color:#D4AF37;}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;justify-content:center;align-items:center;
+text-align:center;
+background:radial-gradient(circle at center,#121a2e,#0a0f1c);
+padding:0 20px;
+}
+.hero h1{
+font-size:3.5rem;font-weight:800;
+}
+.hero span{color:#D4AF37;}
+.hero p{margin-top:20px;color:#aaa;max-width:600px;margin:auto;}
+.btn{
+margin-top:30px;
+padding:15px 45px;
+background:#D4AF37;
+color:#000;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+transition:0.4s;
+display:inline-block;
+}
+.btn:hover{box-shadow:0 0 30px #D4AF37;}
+
+/* SECTION */
+section{padding:120px 80px;text-align:center;}
+h2{color:#D4AF37;margin-bottom:20px;}
+
+/* GLOBAL STATS */
+.stats{
+display:flex;justify-content:center;gap:60px;
+flex-wrap:wrap;margin-top:40px;
+}
+.stat{
+background:#111a2e;
+padding:40px;border-radius:15px;
+width:260px;
+transition:0.4s;
+border:1px solid #1c2740;
+}
+.stat:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(212,175,55,0.6);
+}
+.stat h3{color:#D4AF37;font-size:2rem;}
+
+/* EQUITY GRAPH */
+.graph{
+margin-top:50px;
+height:250px;
+position:relative;
+background:#111a2e;
+border-radius:15px;
+overflow:hidden;
+}
+.line{
+position:absolute;
+bottom:0;
+width:100%;
+height:100%;
+background:linear-gradient(to top right,#D4AF37 0%,transparent 60%);
+clip-path:polygon(0% 80%,20% 70%,40% 60%,60% 50%,80% 30%,100% 10%,100% 100%,0% 100%);
+animation:rise 3s ease-in-out forwards;
+}
+@keyframes rise{
+from{clip-path:polygon(0% 95%,20% 90%,40% 85%,60% 80%,80% 75%,100% 70%,100% 100%,0% 100%);}
+to{clip-path:polygon(0% 80%,20% 70%,40% 60%,60% 50%,80% 30%,100% 10%,100% 100%,0% 100%);}
+}
+
+/* CHART */
+.chart{
+margin-top:60px;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 0 40px rgba(212,175,55,0.4);
+}
+
+/* FOOTER */
+footer{
+background:#000;
+padding:50px;
+text-align:center;
+color:#777;
+font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="loader">
+<h1>MAZ SAT SET</h1>
+<p style="color:#777;">Global Capital Division</p>
+</div>
+
+<nav>
+<h2>MAZ SAT SET</h2>
+<div>
+<a href="#performance">Performance</a>
+<a href="#global">Global</a>
+<a href="#dashboard">Dashboard</a>
+<a href="#investor">Investor</a>
+</div>
+</nav>
+
+<div class="hero">
+<div>
+<h1>Global <span>Asset Management</span></h1>
+<p>Institutional-grade trading strategies with precision execution and disciplined capital protection.</p>
+<a href="#dashboard" class="btn">Access Global Dashboard</a>
+</div>
+</div>
+
+<section id="performance">
+<h2>Fund Performance</h2>
+<div class="stats">
+<div class="stat">
+<h3>$25M</h3>
+<p>Assets Under Management</p>
+</div>
+<div class="stat">
+<h3>+34%</h3>
+<p>Annual Net Return</p>
+</div>
+<div class="stat">
+<h3>2.1</h3>
+<p>Sharpe Ratio</p>
+</div>
+</div>
+
+<div class="graph">
+<div class="line"></div>
+</div>
+</section>
+
+<section id="global">
+<h2>Global Market Exposure</h2>
+<p>Forex • Gold • Indices • Commodities • Crypto</p>
+</section>
+
+<section id="dashboard">
+<h2>Institutional Market Dashboard</h2>
+<div class="chart">
+<iframe src="https://s.tradingview.com/widgetembed/?symbol=OANDA:XAUUSD&interval=15&theme=dark"
+width="100%" height="500" frameborder="0"></iframe>
+</div>
+</section>
+
+<section id="investor">
+<h2>Investor Portal</h2>
+<p>Request confidential performance reports & partnership access.</p>
+<a href="#" class="btn">Request Secure Access</a>
+</section>
+
+<footer>
+© 2026 MAZ SAT SET | Global Capital Management
+</footer>
+
+<script>
+window.onload=function(){
+setTimeout(function(){
+document.getElementById("loader").style.display="none";
+},2000);
+}
+</script>
+
+</body>
+</html>
